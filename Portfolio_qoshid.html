@@ -1,0 +1,554 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Portfolio | M.Qoshid Al Badrana</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;family=Nanum+Pen+Script&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-variant": "#e4e2e1",
+              surface: "#fbf9f8",
+              primary: "#b21e24",
+              "on-tertiary-fixed-variant": "#0e5138",
+              "primary-fixed": "#ffdad7",
+              "error-container": "#ffdad6",
+              "on-background": "#1b1c1c",
+              error: "#ba1a1a",
+              "tertiary-fixed": "#b1f0ce",
+              "primary-container": "#d53939",
+              "tertiary-fixed-dim": "#95d4b3",
+              "on-secondary-fixed-variant": "#544600",
+              "on-primary": "#ffffff",
+              "outline-variant": "#e3bebb",
+              "on-error-container": "#93000a",
+              "secondary-container": "#fcd400",
+              "surface-container-low": "#f6f3f2",
+              "on-secondary": "#ffffff",
+              "inverse-on-surface": "#f3f0f0",
+              "surface-bright": "#fbf9f8",
+              "on-tertiary-fixed": "#002114",
+              "on-tertiary-container": "#eefff3",
+              "on-primary-fixed": "#410004",
+              "inverse-surface": "#303030",
+              "on-surface": "#1b1c1c",
+              "on-tertiary": "#ffffff",
+              "primary-fixed-dim": "#ffb3ad",
+              "secondary-fixed-dim": "#e9c400",
+              "on-secondary-fixed": "#221b00",
+              secondary: "#705d00",
+              "surface-container": "#f0eded",
+              background: "#fbf9f8",
+              tertiary: "#28664b",
+              "secondary-fixed": "#ffe16d",
+              outline: "#8e706d",
+              "on-error": "#ffffff",
+              "on-secondary-container": "#6e5c00",
+              "surface-container-high": "#eae8e7",
+              "surface-dim": "#dcd9d9",
+              "surface-container-lowest": "#ffffff",
+              "tertiary-container": "#437f63",
+              "inverse-primary": "#ffb3ad",
+              "on-surface-variant": "#5a403e",
+              "on-primary-container": "#fffaf9",
+              "surface-container-highest": "#e4e2e1",
+              "on-primary-fixed-variant": "#930013",
+              "surface-tint": "#b62226",
+              "warm-cream": "#FFED9F",
+              charcoal: "#343434",
+              "contact-bg": "#E4F3F7",
+              "border-light": "#ECF0F1",
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+            spacing: {
+              "margin-desktop": "80px",
+              "max-width": "1440px",
+              "margin-mobile": "20px",
+              gutter: "24px",
+              columns: "12",
+              "section-padding": "120px",
+            },
+            fontFamily: {
+              "display-lg-mobile": ["Bricolage Grotesque"],
+              "body-md": ["Inter"],
+              "headline-md": ["Inter"],
+              "label-md": ["Inter"],
+              link: ["Inter"],
+              "headline-sm": ["Inter"],
+              "display-lg": ["Bricolage Grotesque"],
+              nanum: ["Nanum Pen Script", "cursive"],
+            },
+            fontSize: {
+              "display-lg-mobile": [
+                "40px",
+                { lineHeight: "1.2", fontWeight: "600" },
+              ],
+              "body-md": ["16px", { lineHeight: "1.6", fontWeight: "400" }],
+              "headline-md": ["20px", { lineHeight: "1.4", fontWeight: "700" }],
+              "label-md": ["14px", { lineHeight: "1.2", fontWeight: "500" }],
+              link: ["16px", { lineHeight: "1.6", fontWeight: "500" }],
+              "headline-sm": ["18px", { lineHeight: "1.4", fontWeight: "600" }],
+              "display-lg": [
+                "64px",
+                {
+                  lineHeight: "1.1",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "600",
+                },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .wavy-bottom {
+        mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320'%3E%3Cpath fill='%23ffffff' fill-opacity='1' d='M0,224L48,213.3C96,203,192,181,288,186.7C384,192,480,224,576,218.7C672,213,768,171,864,149.3C960,128,1056,128,1152,149.3C1248,171,1344,213,1392,234.7L1440,256L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z'%3E%3C/path%3E%3C/svg%3E");
+        mask-size: cover;
+        mask-repeat: no-repeat;
+        mask-position: bottom;
+      }
+      .organic-blob {
+        border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+      }
+      .portfolio-card:hover {
+        transform: translateY(-8px);
+        box-shadow:
+          0 10px 25px -5px rgba(0, 0, 0, 0.1),
+          0 8px 10px -6px rgba(0, 0, 0, 0.1);
+      }
+    </style>
+  </head>
+  <body class="bg-surface font-body-md text-on-surface">
+    <!-- TopNavBar -->
+    <nav class="fixed top-0 w-full z-50 bg-primary-container">
+      <div
+        class="flex justify-between items-center h-[60px] px-margin-mobile md:px-margin-desktop max-w-max-width mx-auto"
+      >
+        <span class="font-display-lg text-headline-md font-bold text-on-primary"
+          >M. Qoshid A.B</span
+        >
+        <div class="hidden md:flex items-center space-x-8">
+          <a
+            class="text-secondary-container font-bold border-b-2 border-secondary-container pb-1 font-label-md text-label-md"
+            href="#projects"
+            >Projects</a
+          >
+          <a
+            class="text-on-primary opacity-90 hover:opacity-100 hover:text-secondary-container transition-colors duration-200 font-label-md text-label-md"
+            href="#about"
+            >About</a
+          >
+          <a
+            class="text-on-primary opacity-90 hover:opacity-100 hover:text-secondary-container transition-colors duration-200 font-label-md text-label-md"
+            href="#skills"
+            >Skills</a
+          >
+          <a
+            class="text-on-primary opacity-90 hover:opacity-100 hover:text-secondary-container transition-colors duration-200 font-label-md text-label-md"
+            href="#contact"
+            >Contact</a
+          >
+          <button
+            class="bg-secondary-container text-on-secondary-fixed font-bold py-2 px-6 rounded-xl scale-95 transition-transform duration-150 hover:scale-100 font-label-md text-label-md"
+          >
+            Hire Me
+          </button>
+        </div>
+        <div class="md:hidden text-on-primary">
+          <span class="material-symbols-outlined">menu</span>
+        </div>
+      </div>
+    </nav>
+    <!-- Hero Section -->
+    <section
+      class="bg-warm-cream pt-[140px] pb-[160px] relative overflow-hidden"
+    >
+      <div
+        class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-2 gap-12 items-center relative z-10"
+      >
+        <div>
+          <h1 class="font-nanum text-[80px] leading-tight text-primary mb-8">
+            Building Clean Code with Creative Logic.
+          </h1>
+          <p
+            class="text-charcoal font-body-md text-body-md max-w-md mb-10 opacity-80"
+          >
+            Halo! Saya M. Qoshid Al Badrana, seorang Software Engineer dari jurusan 
+            Rekayasa Perangkat Lunak (RPL). Saya suka menggabungkan kode yang efisien 
+            dengan logika yang kuat untuk menciptakan aplikasi yang andal.
+          </p>
+          <a
+            href="#projects"
+            class="bg-primary-container text-on-primary font-bold py-4 px-10 rounded-xl text-[16px] hover:brightness-90 transition-all flex items-center gap-3 w-fit"
+          >
+            Explore Projects
+            <span class="material-symbols-outlined">arrow_forward</span>
+          </a>
+        </div>
+        <div class="flex justify-center md:justify-end">
+          <div
+            class="organic-blob w-72 h-72 md:w-96 md:h-96 bg-primary-container overflow-hidden border-[8px] border-white shadow-xl"
+          >
+            <img
+              alt="M. Qoshid Al Badrana Portrait"
+              class="w-full h-full object-cover"
+              data-alt="A professional portrait of M. Qoshid Al Badrana, a modern software engineer with a stylish, approachable look."
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAY4P9bEuLqB2BbVLS-wuBeCqs3SqE4__PSaSAOt1KVOQk8mo5hOH_n_fClqC6cmhbVKYFxN0jkcdUKTwx77sU5jxjHFk7Rx21ewHxcDRWdDM8ILwQEKKfxVuKxgYUZXq43t3oMoJ7LoMtQttsDvfiGutzQazhb-urawHUwQRb8uYo-F-CTDIMSfgEhEnGh24QsVtqUX1JA61XsqH2bnDiXy5tfOQFI_9WJ_fy_tJgN_6OrZeBj1-ooswbJzuR1gbVyrGfNrNxL7vsY"
+            />
+          </div>
+        </div>
+      </div>
+      <!-- Organic Wavy Divider -->
+      <div class="absolute bottom-0 left-0 w-full leading-[0]">
+        <svg
+          class="relative block w-full h-[120px]"
+          data-name="Layer 1"
+          preserveaspectratio="none"
+          viewbox="0 0 1200 120"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5,73.84-4.36,147.54,16.88,218.2,35.26,69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z"
+            fill="#FFED9F"
+            opacity=".25"
+          ></path>
+          <path
+            d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z"
+            fill="#FFED9F"
+            opacity=".5"
+          ></path>
+          <path
+            d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z"
+            fill="#FFED9F"
+          ></path>
+        </svg>
+      </div>
+    </section>
+    <!-- Portfolio Section -->
+    <section class="bg-white py-section-padding" id="projects">
+      <div
+        class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop"
+      >
+        <div class="flex justify-between items-end mb-16">
+          <div>
+            <span
+              class="bg-secondary-container text-on-secondary-fixed font-bold px-3 py-1 rounded-full text-label-md mb-4 inline-block"
+              >PORTFOLIO</span
+            >
+            <h2 class="font-display-lg text-display-lg text-on-surface">
+              Selected Projects
+            </h2>
+          </div>
+          <div class="hidden md:block">
+            <p
+              class="text-surface-variant font-body-md max-w-xs text-right text-on-surface-variant"
+            >
+              Kumpulan proyek pengembangan aplikasi yang berfokus pada fungsionalitas dan skalabilitas.
+            </p>
+          </div>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Project Card 1 -->
+          <div
+            class="portfolio-card bg-white rounded-xl border border-[#E4F3F7] p-6 transition-all duration-300 group"
+          >
+            <div
+              class="aspect-video mb-6 overflow-hidden rounded-lg bg-surface-container-low"
+            >
+              <img
+                alt="Fintech API Dashboard"
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWEvZ5lkXrwXwKRIOA6zn4Z5rmeFzDvBsAPf9THyPdStdMo-A7mMIj-PFn35R3OtRv3uwvXZeMVld4CzzjkMsMejPFD48vQbTbnyHMuduTRdTfojhPfX4ykLIGbvyv4Nxx2H6CDJzgOsHDpGG67PXoQf-ebSpIYSKfEBhk7Qpnr6MyKjpCI372oFGAhtZ1Jb_3BJkHsw-ad7_KlsC6XtXSBbiC_wFEJw3y0FuYZYcz6956JrOKrPIoYIZCGnrXX7aFf2fYjd1nMlNl"
+              />
+            </div>
+            <div class="flex gap-2 mb-4">
+              <span
+                class="bg-tertiary bg-opacity-10 text-tertiary px-3 py-1 rounded-full text-[12px] font-bold"
+                >Backend</span
+              >
+              <span
+                class="bg-secondary-container bg-opacity-20 text-secondary px-3 py-1 rounded-full text-[12px] font-bold"
+                >Web App</span
+              >
+            </div>
+            <h3 class="font-display-lg text-headline-sm mb-2 text-on-surface">
+              Nova Rest API
+            </h3>
+            <p class="text-[14px] font-[Arial] text-on-surface-variant mb-6">
+              Pengembangan arsitektur backend sistem keuangan yang aman, cepat, 
+              serta dilengkapi dokumentasi endpoint API yang lengkap.
+            </p>
+            <a
+              class="text-primary font-bold flex items-center gap-2 group-hover:gap-3 transition-all"
+              href="#"
+            >
+              View Repository
+              <span class="material-symbols-outlined text-[18px]"
+                >open_in_new</span
+              >
+            </a>
+          </div>
+          <!-- Project Card 2 -->
+          <div
+            class="portfolio-card bg-white rounded-xl border border-[#E4F3F7] p-6 transition-all duration-300 group"
+          >
+            <div
+              class="aspect-video mb-6 overflow-hidden rounded-lg bg-surface-container-low"
+            >
+              <img
+                alt="E-commerce mobile app"
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJjhthq60q8fUVX7sSvMlMZeyZeJ9o3yB9F399ynfHFmxy3nZprbvasSED96rsP0ei5Ep6EqDriiUtUuhI7oBcOaguDw3QPJ38d2ExFcAApw7mWEV9Sq_zxUaa0TMzkHKS58gBImeBByzfqJCaHCd-XH_kVfZWxwKbroxIQIl5PCQiOT_nTOF0TAn_WaVRarGSE-UKGLfdEYeX1Rbpsq3lXIdjqu_7u70WgZUyO-_wh27y-zNDrNtUEzcn-0jynH_9B3NsVf4sKFQz"
+              />
+            </div>
+            <div class="flex gap-2 mb-4">
+              <span
+                class="bg-tertiary bg-opacity-10 text-tertiary px-3 py-1 rounded-full text-[12px] font-bold"
+                >Mobile</span
+              >
+              <span
+                class="bg-secondary-container bg-opacity-20 text-secondary px-3 py-1 rounded-full text-[12px] font-bold"
+                >Flutter</span
+              >
+            </div>
+            <h3 class="font-display-lg text-headline-sm mb-2 text-on-surface">
+              Solstice Commerce
+            </h3>
+            <p class="text-[14px] font-[Arial] text-on-surface-variant mb-6">
+              Aplikasi Android/iOS toko online modern dengan manajemen state 
+              yang clean, integrasi payment gateway, dan performa tinggi.
+            </p>
+            <a
+              class="text-primary font-bold flex items-center gap-2 group-hover:gap-3 transition-all"
+              href="#"
+            >
+              View Project Code
+              <span class="material-symbols-outlined text-[18px]"
+                >open_in_new</span
+              >
+            </a>
+          </div>
+          <!-- Project Card 3 -->
+          <div
+            class="portfolio-card bg-white rounded-xl border border-[#E4F3F7] p-6 transition-all duration-300 group"
+          >
+            <div
+              class="aspect-video mb-6 overflow-hidden rounded-lg bg-surface-container-low"
+            >
+              <img
+                alt="Fullstack Website"
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCK2cLrbxyQmqU1l54jtc3FA6QJvRbolx4yojTkcrGxPY2Ijljsngs-4UccpwaeLBct1rKego-fG3FBIJ9Hi0d8rKBLYdFvLDkHuZGRydMYINspa5LZtcLgafrLB734AMBu25XAGUmLYeojXW6ln_YZBSzUY3FSduPteZYijAo1dQDL1bj8oH64DOxoPgqIa-TANL56o7WTPHL3Bh9nSZQ-g_4FPYOiIl1Dt-uZgkcPMOEu_FCuWG_j40U3RSGqQeCpR38nPxTu9Ae_"
+              />
+            </div>
+            <div class="flex gap-2 mb-4">
+              <span
+                class="bg-tertiary bg-opacity-10 text-tertiary px-3 py-1 rounded-full text-[12px] font-bold"
+                >Fullstack</span
+              >
+              <span
+                class="bg-secondary-container bg-opacity-20 text-secondary px-3 py-1 rounded-full text-[12px] font-bold"
+                >Laravel</span
+              >
+            </div>
+            <h3 class="font-display-lg text-headline-sm mb-2 text-on-surface">
+              Kinect Inventory System
+            </h3>
+            <p class="text-[14px] font-[Arial] text-on-surface-variant mb-6">
+              Sistem informasi berbasis web untuk manajemen stok barang perusahaan startup, 
+              lengkap dengan sistem autentikasi dan laporan berkala.
+            </p>
+            <a
+              class="text-primary font-bold flex items-center gap-2 group-hover:gap-3 transition-all"
+              href="#"
+            >
+              Read Documentation
+              <span class="material-symbols-outlined text-[18px]"
+                >open_in_new</span
+              >
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- About Section -->
+    <section class="bg-surface-container-lowest py-section-padding" id="about">
+      <div
+        class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-2 gap-16 items-center"
+      >
+        <div class="order-2 md:order-1 bg-warm-cream p-12 rounded-xl shadow-sm">
+          <h2 class="font-display-lg text-display-lg text-primary mb-6">
+            Joyful Professionalism.
+          </h2>
+          <div class="space-y-6 text-charcoal font-body-md text-body-md">
+            <p>
+              Bagi saya, menulis baris kode pemrograman tidak harus menjadi pekerjaan yang kaku. 
+              Saya selalu membawa energi positif dan antusiasme tinggi ke dalam setiap proyek software yang dikerjakan.
+            </p>
+            <p>
+              Sebagai siswa/lulusan Rekayasa Perangkat Lunak (RPL), saya telah dilatih untuk 
+              memahami siklus hidup pengembangan perangkat lunak (SDLC), mulai dari analisis kebutuhan, 
+              perancangan basis data, hingga pengujian aplikasi.
+            </p>
+            <div id="skills" class="grid grid-cols-2 gap-4 mt-8">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary"
+                  >check_circle</span
+                >
+                <span class="font-bold">Web Development</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary"
+                  >check_circle</span
+                >
+                <span class="font-bold">Database Design</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary"
+                  >check_circle</span
+                >
+                <span class="font-bold">RESTful API</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary"
+                  >check_circle</span
+                >
+                <span class="font-bold">OOP Programming</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="order-1 md:order-2">
+          <div class="relative group">
+            <div
+              class="absolute -top-4 -left-4 w-24 h-24 bg-secondary-container rounded-full z-0 opacity-50 group-hover:scale-110 transition-transform"
+            ></div>
+            <div
+              class="absolute -bottom-4 -right-4 w-32 h-32 bg-primary-container rounded-full z-0 opacity-20 group-hover:scale-110 transition-transform"
+            ></div>
+            <img
+              alt="Workspace engineering"
+              class="rounded-xl shadow-lg relative z-10 grayscale hover:grayscale-0 transition-all duration-700"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxyKerQIvqFsFVXKSQfKuRb8lEVlaGVB5ad8SRxVYSTamZTIGj0vSwzB7EtbxuBD3vQVb4FuqqqaJf7vAkFLk2F09Q4aSQRw5NGeUPIipAAwmHnc_dGjmrfwvS7cC3ZWYyUeoJhQHUt9wbjmPbdxJ6m3ndTu_F5ngNvC5QbgOTShFouUiGWxbM31zG00W2R1isEAG187mCEFyldedWwndiIAYleg_0VYldGygc8CEECcUPu6yWgYE6EueK0SvKSjho4FaMWpKd7ZUw"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Contact Section -->
+    <section class="bg-contact-bg py-section-padding" id="contact">
+      <div class="max-w-3xl mx-auto px-margin-mobile text-center">
+        <h2 class="font-display-lg text-display-lg text-on-surface mb-4">
+          Let's Connect
+        </h2>
+        <p class="text-on-surface-variant mb-12 max-w-lg mx-auto">
+          Punya ide aplikasi menarik atau butuh bantuan pembuatan sistem software? 
+          Yuk, kirim pesan dan mari kita diskusikan proyek kamu!
+        </p>
+        <form
+          class="bg-white p-8 md:p-12 rounded-xl shadow-sm text-left grid gap-6"
+        >
+          <div class="grid md:grid-cols-2 gap-6">
+            <div>
+              <label
+                class="block font-label-md text-label-md text-on-surface mb-2"
+                >Name</label
+              >
+              <input
+                class="w-full bg-white border border-border-light rounded-lg p-3 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all"
+                placeholder="Nama Kamu"
+                type="text"
+              />
+            </div>
+            <div>
+              <label
+                class="block font-label-md text-label-md text-on-surface mb-2"
+                >Email</label
+              >
+              <input
+                class="w-full bg-white border border-border-light rounded-lg p-3 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all"
+                placeholder="halo@example.com"
+                type="email"
+              />
+            </div>
+          </div>
+          <div>
+            <label
+              class="block font-label-md text-label-md text-on-surface mb-2"
+              >Message</label
+            >
+            <textarea
+              class="w-full bg-white border border-border-light rounded-lg p-3 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all"
+              placeholder="Ceritakan tentang proyek atau aplikasi yang ingin dibuat..."
+              rows="4"
+            ></textarea>
+          </div>
+          <button
+            class="bg-primary-container text-on-primary font-bold py-4 px-8 rounded-xl hover:brightness-90 transition-all flex items-center justify-center gap-2"
+            type="submit"
+          >
+            Send Message
+            <span class="material-symbols-outlined">send</span>
+          </button>
+        </form>
+      </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-surface py-section-padding">
+      <div
+        class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop max-w-max-width mx-auto gap-8"
+      >
+        <div class="text-center md:text-left">
+          <span
+            class="font-display-lg text-headline-sm font-bold text-primary block mb-2"
+            >M. Qoshid Al Badrana</span
+          >
+          <p class="font-body-md text-body-md text-on-surface-variant max-w-xs">
+            © 2026 M. Qoshid Al Badrana. Crafted with Joyful Professionalism.
+          </p>
+        </div>
+        <div class="flex flex-wrap justify-center gap-8">
+          <a
+            class="text-on-surface-variant hover:text-primary transition-colors duration-200 font-label-md text-label-md"
+            href="#"
+            >GitHub</a
+          >
+          <a
+            class="text-on-surface-variant hover:text-primary transition-colors duration-200 font-label-md text-label-md"
+            href="#"
+            >LinkedIn</a
+          >
+          <a
+            class="text-on-surface-variant hover:text-primary transition-colors duration-200 font-label-md text-label-md"
+            href="#"
+            >Email</a
+          >
+          <a
+            class="text-on-surface-variant hover:text-primary transition-colors duration-200 font-label-md text-label-md"
+            href="#"
+            >Resume</a
+          >
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
